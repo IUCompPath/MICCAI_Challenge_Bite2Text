@@ -1,0 +1,41 @@
+﻿# ---- Zenodo-hosted assets (never commit) ----
+*.tar
+*.tar.gz
+*.npz
+*.stl
+*.obj
+*.zip
+*.pt
+*.pth
+*.ckpt
+report_bank*.json
+train_geom*.json
+train_img_embeds*.npz
+geom_stats.json
+
+# ---- data / outputs ----
+*.jsonl
+preds_*.json
+/input/
+/output/
+test/
+test_full*/
+out/
+F1979_*.stl
+F2014/
+photos_*.tar
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.bak
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

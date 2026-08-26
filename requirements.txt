@@ -1,0 +1,7 @@
+transformers==4.53.2
+tokenizers<0.22
+trimesh==5.0.0
+scipy
+numpy<2.3
+pillow
+pillow-heif
