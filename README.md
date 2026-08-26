@@ -24,7 +24,7 @@ Python 3.11. The system is packaged as a Docker container and runs offline (no n
 
 The container bakes in the report bank, image embeddings, geometry statistics, and the DINOv2 encoder at build time, then reads each case from `/input` and writes a report to `/output`. There is no training step in this repository; the retrieval bank and embeddings are provided as released assets, and the procedure that produced them is described in the paper.
 
-1. Download the asset bundle from Zenodo (DOI 10.5281/zenodo.<PLACEHOLDER>) and unzip it into the repository root, so that the following files sit next to the `Dockerfile`:
+1. Download the asset bundle from Zenodo (DOI 10.5281/zenodo.22103859) and unzip it into the repository root, so that the following files sit next to the `Dockerfile`:
 
 ```
 MICCAI_Challenge_Bite2Text/
