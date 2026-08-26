@@ -1,8 +1,8 @@
-# OrthoScribe — Training-Free Multimodal Orthodontic Report Generation via Photographic Retrieval and 3D Geometry Correction
+# OrthoScribe - Training-Free Multimodal Orthodontic Report Generation via Photographic Retrieval and 3D Geometry Correction
 
 Training-free pipeline for orthodontic report generation from intraoral data. Query photographs are embedded with a self-supervised image model to retrieve a similar training report; the top candidates are re-ranked by occlusal geometry measured from the 3D meshes; a precision filter removes unverifiable patient-specific claims; and overjet and overbite descriptors are overwritten with values measured directly from the meshes. No task-specific training is required. Submitted to the **MICCAI 2026 ODIN Bite2Text challenge (Task 2)**.
 
-**Team IUCompPath** — Sanket Kachole, Spyridon Bakas (Division of Computational Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
+**Team IUCompPath** - Sanket Kachole, Spyridon Bakas (Division of Computational Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
 
 - Challenge: https://odin2026.grand-challenge.org/
 - Assets (Zenodo): https://doi.org/<PLACEHOLDER_ZENODO_DOI>
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 
 Python 3.11. The system is packaged as a Docker container and runs offline (no network access at inference). Inference fits on a single 16 GB GPU (NVIDIA T4) or a 24 GB GPU (A10G); no vision–language model is loaded at inference. Median runtime is well under the 5 min/case challenge budget.
 
-## 2. Usage — Inference from released assets
+## 2. Usage - Inference from released assets
 
 The container bakes in the report bank, image embeddings, geometry statistics, and the DINOv2 encoder at build time, then reads each case from `/input` and writes a report to `/output`. There is no training step in this repository; the retrieval bank and embeddings are provided as released assets, and the procedure that produced them is described in the paper.
 
