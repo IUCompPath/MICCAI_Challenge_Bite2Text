@@ -5,7 +5,7 @@ Training-free pipeline for orthodontic report generation from intraoral data. Qu
 **Team IUCompPath** - Sanket Kachole, Spyridon Bakas (Division of Computational Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
 
 - Challenge: https://odin2026.grand-challenge.org/
-- Assets (Zenodo): https://doi.org/<PLACEHOLDER_ZENODO_DOI>
+- Assets (Zenodo): https://doi.org/10.5281/zenodo.22103859
 - Dataset (ODIN 2026 Bite2Text): released by the challenge organizers; not redistributed here.
 
 ## Method in brief
@@ -41,7 +41,7 @@ MICCAI_Challenge_Bite2Text/
 
 ```bash
 # from the repo root
-wget https://zenodo.org/records/<PLACEHOLDER_RECORD>/files/orthoscribe_assets.zip
+wget https://zenodo.org/records/22103859/files/orthoscribe_assets.zip
 unzip orthoscribe_assets.zip
 rm orthoscribe_assets.zip
 # the zip unpacks the five asset files plus the dinov2/ folder into the repo root
@@ -104,7 +104,7 @@ The geometry logic in `geom/extract_geom.py` is the readable reference implement
 
 ## 5. Assets
 
-The report bank, image embeddings, geometry statistics, medoid fallback, and the DINOv2 encoder are hosted on Zenodo: https://doi.org/<PLACEHOLDER_ZENODO_DOI> (checksums in the record). The ODIN 2026 Bite2Text dataset is released by the challenge organizers and is not redistributed here; request access through the challenge.
+The report bank, image embeddings, geometry statistics, medoid fallback, and the DINOv2 encoder are hosted on Zenodo: https://doi.org/10.5281/zenodo.22103859 (checksums in the record). The ODIN 2026 Bite2Text dataset is released by the challenge organizers and is not redistributed here; request access through the challenge.
 
 ## Caveats
 
